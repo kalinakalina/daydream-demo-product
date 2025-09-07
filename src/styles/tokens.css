@@ -1,0 +1,8 @@
+:root {
+  --color-brand: #5b8cfa;
+  --color-brand-emphasis: #3a6ee8;
+  --color-surface: #f8f9fb;
+  --color-text: #0f172a;
+  --color-muted: #475569;
+  --radius-lg: 16px; --radius-md: 10px; --radius-sm: 6px;
+}
